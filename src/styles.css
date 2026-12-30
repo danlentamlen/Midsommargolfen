@@ -80,6 +80,16 @@ body{font-family:var(--sans);background:var(--bg);color:var(--ink);font-size:15p
 /* --- PAGE SYSTEM ---------------------------------------------- */
 .page{display:none}.page.on{display:block}
 .page-body{padding-top:var(--top)}
+
+/* --- UNDER CONSTRUCTION BANNER -------------------------------- */
+/* Sits below the fixed sponsor bar + nav, so it takes over the top offset from .page-body */
+.uc-banner{margin-top:var(--top);background:var(--gold);color:var(--ink);text-align:center}
+.uc-banner::before,.uc-banner::after{content:'';display:block;height:18px;background:repeating-linear-gradient(-45deg,var(--ink) 0 18px,var(--gold) 18px 36px)}
+.uc-banner ~ .page-body{padding-top:0}
+.uc-in{max-width:var(--max);margin:0 auto;padding:2.25rem 1.25rem 2.5rem}
+.uc-title{font-family:var(--serif);font-size:clamp(2.3rem,6vw,4.75rem);font-weight:700;line-height:1.02;text-wrap:balance;margin-bottom:.75rem}
+.uc-text{font-size:clamp(1rem,1.6vw,1.2rem);font-weight:500}
+.uc-date{font-family:var(--serif);font-size:clamp(1.7rem,3.6vw,2.75rem);font-weight:700;line-height:1.2;margin:.15rem 0 .35rem}
 @keyframes fadein{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
 .fade{animation:fadein .22s ease}
 
